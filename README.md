@@ -1,0 +1,1 @@
+En este ejercicio se lee un archivo serializado con una lista de manos de póker. Después, se detecta si alguna mano es full, póker o doble pareja. Por último, se guardan en archivos .txt los ids de los jugadores con cada una de esas jugadas.
