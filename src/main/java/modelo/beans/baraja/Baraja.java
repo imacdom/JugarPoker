@@ -57,4 +57,8 @@ public class Baraja {
 
         return mano;
     }
+
+    public int size(){
+        return baraja.size();
+    }
 }

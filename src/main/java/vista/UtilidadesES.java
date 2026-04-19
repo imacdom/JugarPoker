@@ -37,4 +37,17 @@ public class UtilidadesES {
         return lectura;
     }
 
+    public int pedirNumero(String mensaje) throws IOException {
+        int lectura;
+        mostrarMensajeln(mensaje);
+        mostrarMensaje("> ");
+        try{
+            lectura= Integer.parseInt(flujoEntrada.readLine());
+
+        } catch (IOException e) {
+            throw new IOException("Error al leer entero");
+        }
+        return lectura;
+    }
+
 }

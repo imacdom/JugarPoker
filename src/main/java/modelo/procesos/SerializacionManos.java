@@ -17,10 +17,11 @@ public class SerializacionManos{
 
     public SerializacionManos() {
         listaManos= new LinkedList<>();
-        addManos();
     }
 
     public void serializar()throws IOException {
+        addManos();
+
         File manosArch= new File("manos.ser");
 
         try(ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(manosArch))){
@@ -39,6 +40,8 @@ public class SerializacionManos{
 
     private void addManos(){
         ArrayList<String> ids= idAleatorio();
+        baraja= new Baraja();
+        listaManos= new LinkedList<>();
 
         for (String id : ids) {
             listaManos.add(new Mano(id, baraja.cogerMano()));
@@ -55,6 +58,8 @@ public class SerializacionManos{
         ids.add("MarveGK");
         ids.add("0192Amparo");
         ids.add("Zz_Vega_zZ");
+        ids.add("P-Reverte22");
+        ids.add("Rafa00");
         Collections.shuffle(ids);
 
         return ids;

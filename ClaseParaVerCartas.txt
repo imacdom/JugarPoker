@@ -10,10 +10,9 @@ import java.util.LinkedList;
 
 public class Comprobar {
 
-    /*
     public void mostrarManos(){
         LinkedList<Mano> manos;
-        manos = new Comprobar().mostrarManos();
+        manos = new Comprobar().sacarManos();
 
         for (Mano mano : manos){
             mano.info();
@@ -32,5 +31,4 @@ public class Comprobar {
         return manos;
     }
 
-     */
 }
