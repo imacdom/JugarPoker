@@ -35,6 +35,10 @@ public class JuegoPokerImpl implements  JuegoPoker {
                 }
             }
 
+            if(i==0 && numCartasRep==0){
+                return false;
+            }
+
             if (numCartasRep == 2) {
                 tresIguales = true;
             } else if (numCartasRep == 1) {
