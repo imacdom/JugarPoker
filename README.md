@@ -1,0 +1,1 @@
+En este ejercicio se muestra como a partir de un archivo serializado que contiene una lista de "manos" de poker, se leen las cartas de los jugadores (manos) y se detecta si alguna de estas tiene: Full, Poker o Doble Pareja. Una vez leídas se procede a almacenar los ids de los jugadores que poseen cartas con dichas clasificaciones en un archivo .txt con el nombre de las mismas
